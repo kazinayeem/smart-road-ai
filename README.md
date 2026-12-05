@@ -73,12 +73,12 @@ Each document is available as Word and PDF in [`documentation/submission/`](docu
 
 | Document | PDF |
 |---|---|
-| SRS (lab report) with code of the main features | [01_SRS_Lab_Report.pdf](documentation/submission/01_SRS_Lab_Report.pdf) |
-| Project proposal | [02_Project_Proposal.pdf](documentation/submission/02_Project_Proposal.pdf) |
-| Code documentation | [03_Code_Documentation.pdf](documentation/submission/03_Code_Documentation.pdf) |
-| Diagrams and workflows | [04_Diagrams_and_Workflows.pdf](documentation/submission/04_Diagrams_and_Workflows.pdf) |
-| Group discussion | [05_Group_Discussion.pdf](documentation/submission/05_Group_Discussion.pdf) |
-| Presentation slides | [06_Presentation_Slides.pdf](documentation/submission/06_Presentation_Slides.pdf) · [PPTX](documentation/submission/06_Presentation_Slides.pptx) |
+| SRS (lab report) with code of the main features | [SRS_Lab_Report_42_H1_03_022_682_628.pdf](documentation/submission/SRS_Lab_Report_42_H1_03_022_682_628.pdf) |
+| Project proposal | [Project_Proposal_42_H1_03_022_682_628.pdf](documentation/submission/Project_Proposal_42_H1_03_022_682_628.pdf) |
+| Code documentation | [Code_Documentation_42_H1_03_022_682_628.pdf](documentation/submission/Code_Documentation_42_H1_03_022_682_628.pdf) |
+| Diagrams and workflows | [Diagrams_and_Workflows_42_H1_03_022_682_628.pdf](documentation/submission/Diagrams_and_Workflows_42_H1_03_022_682_628.pdf) |
+| Group discussion | [Group_Discussion_42_H1_03_022_682_628.pdf](documentation/submission/Group_Discussion_42_H1_03_022_682_628.pdf) |
+| Presentation slides | [Presentation_Slides_42_H1_03_022_682_628.pdf](documentation/submission/Presentation_Slides_42_H1_03_022_682_628.pdf) · [PPTX](documentation/submission/Presentation_Slides_42_H1_03_022_682_628.pptx) |
 
 ## 👤 Team
 

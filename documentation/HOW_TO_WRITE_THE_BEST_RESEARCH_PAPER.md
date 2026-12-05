@@ -252,6 +252,6 @@ When presenting to your thesis board or answering peer-review questions, use the
 - [x] **Free OSM Integration:** Leaflet and osmdroid working with zero API key errors.
 - [x] **Comparative Literature Matrix:** Surveyed and benchmarked 5 papers.
 - [x] **PDF Documentation:** Generated publication-grade reports:
-  * [SmartPothole_Academic_Comparative_Analysis.pdf](file:///Users/mohammadalinayeem/Project%20&%20Code/pothole%20full%20porject/documentation/SmartPothole_Academic_Comparative_Analysis.pdf)
-  * [SmartPothole_Optimization_and_Thesis_Roadmap.pdf](file:///Users/mohammadalinayeem/Project%20&%20Code/pothole%20full%20porject/documentation/SmartPothole_Optimization_and_Thesis_Roadmap.pdf)
+  * [SmartPothole_Academic_Comparative_Analysis.pdf](SmartPothole_Academic_Comparative_Analysis.pdf)
+  * [SmartPothole_Optimization_and_Thesis_Roadmap.pdf](SmartPothole_Optimization_and_Thesis_Roadmap.pdf)
 - [x] **Git Repository Synced:** Clean branch `main` pushed to `https://github.com/kazinayeem/smart-road-ai.git`.
