@@ -1,6 +1,6 @@
 # SmartPothole: Submission Documents (SE 331, Section 42_H1)
 
-Submitted to **Dipta Dipayan Kar**. Deadline: 9 December 2026, 11:59 PM. Presentation: 10 December.
+Submitted to **Dipta Dipayan Kar**. Deadline: 5 December 2026, 11:59 PM. Presentation: 10 December.
 
 | # | Requirement (from the board) | Word | PDF |
 |---|---|---|---|

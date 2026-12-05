@@ -33,7 +33,7 @@ ACCENT = RGBColor(0x1F, 0x5F, 0x8B)
 GREY = RGBColor(0x55, 0x5F, 0x6D)
 
 PROJECT = "SmartPothole: On-Device Pothole Detection and Road-Maintenance Platform"
-SUBMISSION_DATE = "9 December 2026"
+SUBMISSION_DATE = "5 December 2026"
 
 
 # ---------------------------------------------------------------- block helpers
