@@ -200,7 +200,7 @@ def _docx_setup(doc, short_title):
 
 # ---------------------------------------------------------------- DIU cover sheet
 COVER_LOGO = os.path.join(ASSETS, "diu_cover_logo.png")
-GROUP_NO = "03"
+GROUP_NO = "05"
 SEMESTER = "Fall 2026"
 BATCH = "42"
 SECTION = "42_H1"
