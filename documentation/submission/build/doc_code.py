@@ -136,4 +136,4 @@ python ai-model/scripts/export_and_benchmark.py""", "Listing. Build and run comm
 ]
 
 if __name__ == "__main__":
-    build("03_Code_Documentation", cover, B, "Code Documentation")
+    build("Code_Documentation", cover, B, "Code Documentation")

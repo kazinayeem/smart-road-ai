@@ -4,12 +4,14 @@ Submitted to **Dipta Dipayan Kar**. Deadline: 9 December 2026, 11:59 PM. Present
 
 | # | Requirement (from the board) | Word | PDF |
 |---|---|---|---|
-| 1 | SRS large doc (as lab report) + code of main features | `01_SRS_Lab_Report.docx` | `01_SRS_Lab_Report.pdf` |
-| 2 | Project proposal | `02_Project_Proposal.docx` | `02_Project_Proposal.pdf` |
-| 3 | Only code part + short descriptions | `03_Code_Documentation.docx` | `03_Code_Documentation.pdf` |
-| 4 | Diagrams and workflows | `04_Diagrams_and_Workflows.docx` | `04_Diagrams_and_Workflows.pdf` |
-| 5 | Group discussion doc | `05_Group_Discussion.docx` | `05_Group_Discussion.pdf` |
-| 6 | Presentation slides (project pushed to Git, fork included) | `06_Presentation_Slides.pptx` | `06_Presentation_Slides.pdf` |
+| 1 | SRS large doc (as lab report) + code of main features | `SRS_Lab_Report_42_H1_03_022_682_628.docx` | `SRS_Lab_Report_42_H1_03_022_682_628.pdf` |
+| 2 | Project proposal | `Project_Proposal_42_H1_03_022_682_628.docx` | `Project_Proposal_42_H1_03_022_682_628.pdf` |
+| 3 | Only code part + short descriptions | `Code_Documentation_42_H1_03_022_682_628.docx` | `Code_Documentation_42_H1_03_022_682_628.pdf` |
+| 4 | Diagrams and workflows | `Diagrams_and_Workflows_42_H1_03_022_682_628.docx` | `Diagrams_and_Workflows_42_H1_03_022_682_628.pdf` |
+| 5 | Group discussion doc | `Group_Discussion_42_H1_03_022_682_628.docx` | `Group_Discussion_42_H1_03_022_682_628.pdf` |
+| 6 | Presentation slides (project pushed to Git, fork included) | `Presentation_Slides_42_H1_03_022_682_628.pptx` | `Presentation_Slides_42_H1_03_022_682_628.pdf` |
+
+Files are named `DocName_Section_GroupNo_IDs` (last 3 digits of each member ID). Documents 1 to 4 carry the DIU "Project Assignment Report" cover sheet; the group discussion carries the "Project Report" cover sheet.
 
 ## Team
 - Mohammad Ali Nayeem (232-35-022), Team Lead: did all of the work (AI/ML, Android, web frontend, Firebase backend, testing, deployment, documents and slides)

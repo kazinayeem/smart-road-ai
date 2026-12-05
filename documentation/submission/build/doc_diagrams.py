@@ -98,4 +98,4 @@ B = [
 ]
 
 if __name__ == "__main__":
-    build("04_Diagrams_and_Workflows", cover, B, "Diagrams and Workflows")
+    build("Diagrams_and_Workflows", cover, B, "Diagrams and Workflows")

@@ -136,4 +136,4 @@ B = [
 ]
 
 if __name__ == "__main__":
-    build("02_Project_Proposal", cover, B, "Project Proposal")
+    build("Project_Proposal", cover, B, "Project Proposal")

@@ -5,6 +5,7 @@ cover = {
     "title": "SmartPothole: Record of Group Discussions",
     "subtitle": "What we discussed, the options we compared, what we decided and why",
     "fields": cover_fields(),
+    "sheet": "group",
 }
 
 DATE = "22/11/2026"
@@ -167,4 +168,4 @@ B = [
 ]
 
 if __name__ == "__main__":
-    build("05_Group_Discussion", cover, B, "Group Discussion")
+    build("Group_Discussion", cover, B, "Group Discussion")

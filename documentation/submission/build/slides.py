@@ -19,12 +19,12 @@ from pptx.enum.text import MSO_ANCHOR, PP_ALIGN
 from pptx.oxml.ns import qn
 from pptx.util import Inches, Pt
 
-from render import APK_URL, ASSETS, COURSE, DASHBOARD_URL, GITHUB_URL, LOGO, OUT, TEAM, VIDEO_URL
+from render import APK_URL, ASSETS, COURSE, DASHBOARD_URL, GITHUB_URL, LOGO, OUT, TEAM, VIDEO_URL, file_name
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REF = os.path.join(HERE, "reference_presentation.pptx")
-PPTX = os.path.join(OUT, "06_Presentation_Slides.pptx")
-PDF = os.path.join(OUT, "06_Presentation_Slides.pdf")
+PPTX = os.path.join(OUT, file_name("Presentation_Slides") + ".pptx")
+PDF = os.path.join(OUT, file_name("Presentation_Slides") + ".pdf")
 
 FONT = "Arial"
 NAVY, CARD_DK = "0B1B33", "16294A"
@@ -254,7 +254,7 @@ def build():
 def export_pdf():
     """Draw each slide as HTML and print it with Chrome (no PowerPoint / LibreOffice needed)."""
     from pptx_to_pdf import convert
-    convert(PPTX, PDF, os.path.join(HERE, "html", "06_Presentation_Slides.html"))
+    convert(PPTX, PDF, os.path.join(HERE, "html", "Presentation_Slides.html"))
 
 
 if __name__ == "__main__":

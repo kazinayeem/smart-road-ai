@@ -360,4 +360,4 @@ B = [
 ]
 
 if __name__ == "__main__":
-    build("01_SRS_Lab_Report", cover, B, "SRS Lab Report")
+    build("SRS_Lab_Report", cover, B, "SRS Lab Report")
