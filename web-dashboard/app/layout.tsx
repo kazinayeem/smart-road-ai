@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from 'next';
+import Script from 'next/script';
 import './globals.css';
 import { AuthProvider } from '@/components/AuthProvider';
 import { LangProvider } from '@/components/site/i18n';
@@ -26,6 +27,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       </head>
       <body className="min-h-screen bg-slate-50 text-slate-900 antialiased">
         <LangProvider><AuthProvider>{children}</AuthProvider></LangProvider>
+        <Script
+          src="https://sheuli.bornosoft.bd/widget/loader.js"
+          data-widget-id="u2-11da656a4eb7e5043a90014c"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );
